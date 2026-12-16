@@ -1,0 +1,67 @@
+{
+  "PJM": {
+    "site": "Loudoun County, VA",
+    "lat": 38.95,
+    "lon": -77.45,
+    "hours": 43824,
+    "cf": 0.18300166726112366,
+    "db": "PVGIS-NSRDB",
+    "mounting": [
+      "horizontal_axis_N-S"
+    ],
+    "years": "2011-2015",
+    "source": "EU JRC PVGIS v5.2 seriescalc API"
+  },
+  "ERCOT": {
+    "site": "Abilene, TX",
+    "lat": 32.45,
+    "lon": -99.73,
+    "hours": 43824,
+    "cf": 0.2333095520734787,
+    "db": "PVGIS-NSRDB",
+    "mounting": [
+      "horizontal_axis_N-S"
+    ],
+    "years": "2011-2015",
+    "source": "EU JRC PVGIS v5.2 seriescalc API"
+  },
+  "MISO": {
+    "site": "Des Moines, IA",
+    "lat": 41.59,
+    "lon": -93.62,
+    "hours": 43824,
+    "cf": 0.18837527930736542,
+    "db": "PVGIS-NSRDB",
+    "mounting": [
+      "horizontal_axis_N-S"
+    ],
+    "years": "2011-2015",
+    "source": "EU JRC PVGIS v5.2 seriescalc API"
+  },
+  "CAISO": {
+    "site": "Fresno, CA",
+    "lat": 36.75,
+    "lon": -119.77,
+    "hours": 43824,
+    "cf": 0.2039201706647873,
+    "db": "PVGIS-NSRDB",
+    "mounting": [
+      "horizontal_axis_N-S"
+    ],
+    "years": "2011-2015",
+    "source": "EU JRC PVGIS v5.2 seriescalc API"
+  },
+  "SPP": {
+    "site": "Oklahoma City, OK",
+    "lat": 35.47,
+    "lon": -97.52,
+    "hours": 43824,
+    "cf": 0.2097993642091751,
+    "db": "PVGIS-NSRDB",
+    "mounting": [
+      "horizontal_axis_N-S"
+    ],
+    "years": "2011-2015",
+    "source": "EU JRC PVGIS v5.2 seriescalc API"
+  }
+}
