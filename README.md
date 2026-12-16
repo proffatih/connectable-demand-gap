@@ -2,7 +2,7 @@
 
 Code and data for the article *Connectable demand gap of US data centers to 2035:
 interconnection lead times, firm-service bypass and planning levers* (Fatih Gül,
-AI & IoT Research Laboratory, Recep Tayyip Erdoğan University).
+Artificial Intelligence and Internet of Things Research Laboratory, Recep Tayyip Erdoğan University).
 
 The model estimates how much of the firm capacity needed by new US data-center load
 can be in service by 2030 and 2035 (load-connection and supply-adequacy channels in a
