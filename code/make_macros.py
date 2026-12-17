@@ -91,7 +91,7 @@ ON = {"series_2030": "SerThirty", "series_2035": "SerThirtyFive", "supply_2030":
 for o, on in ON.items():
     for f, fn in SN.items():
         m(f"ST{on}{fn}", S[o]["ST"][f], 2)
-m("SobolConv", max(v["max_abs_diff_n4096_vs_n16384"] for v in S.values()), 3)
+m("SobolConv", max(v["max_abs_diff_n4096_vs_n16384"] for v in S.values()), 4)
 m("NMC", R["meta"]["n_mc"])
 os.makedirs(os.path.join(HERE, "..", "manuscript"), exist_ok=True)
 open(os.path.join(HERE, "..", "manuscript", "numbers.tex"), "w").write("\n".join(out) + "\n")
